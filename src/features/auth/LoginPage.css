@@ -1,0 +1,183 @@
+/* Scoped Glassmorphism styles and subtle animations for HCM.ai LoginPage */
+
+.hcm-login-bg {
+  background: linear-gradient(135deg, #E9E4FF 0%, #EFEAFF 35%, #E3ECFF 70%, #DCEBFF 100%);
+}
+
+.hcm-login-ambient-1 {
+  background: radial-gradient(circle, rgba(168, 201, 255, 0.55) 0%, rgba(168, 201, 255, 0) 70%);
+}
+
+.hcm-login-ambient-2 {
+  background: radial-gradient(circle, rgba(81, 69, 229, 0.16) 0%, rgba(233, 228, 255, 0) 70%);
+}
+
+/* 3D Gradient Spheres matching pastel glassmorphism aesthetic */
+.hcm-sphere-tl {
+  background: radial-gradient(
+    circle at 32% 28%,
+    #FFFFFF 0%,
+    #A8C9FF 18%,
+    #5E6AF4 56%,
+    #2639C8 90%,
+    #1D2B9E 100%
+  );
+  box-shadow:
+    0 18px 34px -10px rgba(38, 57, 200, 0.35),
+    inset -6px -8px 14px rgba(24, 34, 130, 0.28);
+}
+
+.hcm-sphere-tr {
+  background: radial-gradient(
+    circle at 30% 26%,
+    #D6E6FF 0%,
+    #88A7FF 22%,
+    #5145E5 62%,
+    #2639C8 94%
+  );
+  box-shadow:
+    0 24px 50px -12px rgba(81, 69, 229, 0.38),
+    inset -12px -14px 28px rgba(30, 35, 140, 0.35);
+}
+
+.hcm-sphere-bl {
+  background: radial-gradient(
+    circle at 34% 28%,
+    #C7DFFF 0%,
+    #88B6FF 24%,
+    #5174F0 58%,
+    #2639C8 92%,
+    #1B299C 100%
+  );
+  box-shadow:
+    0 32px 70px -14px rgba(38, 57, 200, 0.42),
+    inset -18px -22px 42px rgba(20, 32, 130, 0.32);
+}
+
+/* Translucent Glass Card */
+.hcm-glass-card {
+  background: linear-gradient(
+    155deg,
+    rgba(255, 255, 255, 0.80) 0%,
+    rgba(255, 255, 255, 0.56) 52%,
+    rgba(233, 228, 255, 0.46) 100%
+  );
+  backdrop-filter: blur(26px) saturate(145%);
+  -webkit-backdrop-filter: blur(26px) saturate(145%);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    0 28px 65px -16px rgba(38, 57, 200, 0.18),
+    0 12px 30px -10px rgba(81, 69, 229, 0.12),
+    inset 0 1px 1px rgba(255, 255, 255, 0.95);
+}
+
+/* Subtle diagonal glass reflection */
+.hcm-glass-reflection {
+  background: linear-gradient(
+    125deg,
+    rgba(255, 255, 255, 0.55) 0%,
+    rgba(255, 255, 255, 0.12) 28%,
+    rgba(255, 255, 255, 0) 58%
+  );
+}
+
+/* Frosted Input Field */
+.hcm-glass-input {
+  background: rgba(255, 255, 255, 0.58);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    inset 0 1px 2px rgba(32, 38, 74, 0.04),
+    0 2px 8px -2px rgba(81, 69, 229, 0.06);
+}
+
+.hcm-glass-input:hover {
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.hcm-glass-input:focus {
+  background: rgba(255, 255, 255, 0.88);
+  border-color: rgba(81, 69, 229, 0.55);
+  box-shadow:
+    0 0 0 4px rgba(81, 69, 229, 0.12),
+    0 6px 18px -6px rgba(81, 69, 229, 0.18);
+}
+
+/* Primary Indigo -> Deep Blue Gradient Button */
+.hcm-signin-btn {
+  background: linear-gradient(135deg, #5B4DF0 0%, #5145E5 48%, #2639C8 100%);
+  box-shadow:
+    0 12px 26px -6px rgba(81, 69, 229, 0.45),
+    inset 0 1px 1px rgba(255, 255, 255, 0.35);
+}
+
+.hcm-signin-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #6355F5 0%, #483CD9 50%, #1F30B5 100%);
+  box-shadow:
+    0 16px 32px -6px rgba(81, 69, 229, 0.55),
+    inset 0 1px 1px rgba(255, 255, 255, 0.45);
+  transform: translateY(-1px);
+}
+
+/* Demo Role Mini Glass Cards */
+.hcm-demo-glass-card {
+  background: rgba(255, 255, 255, 0.46);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  box-shadow: 0 4px 14px -4px rgba(38, 57, 200, 0.08);
+}
+
+.hcm-demo-glass-card:hover:not(:disabled) {
+  background: rgba(255, 255, 255, 0.78);
+  border-color: rgba(81, 69, 229, 0.38);
+  box-shadow: 0 10px 22px -6px rgba(81, 69, 229, 0.18);
+  transform: translateY(-1px);
+}
+
+/* Subtle slow sphere floating animations */
+@keyframes hcmSphereFloatSlow {
+  0%, 100% {
+    transform: translate3d(0px, 0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate3d(6px, -12px, 0px) scale(1.015);
+  }
+}
+
+@keyframes hcmSphereFloatReverse {
+  0%, 100% {
+    transform: translate3d(0px, 0px, 0px) scale(1);
+  }
+  50% {
+    transform: translate3d(-8px, 10px, 0px) scale(0.985);
+  }
+}
+
+@keyframes hcmSphereFloatMini {
+  0%, 100% {
+    transform: translate3d(0px, 0px, 0px);
+  }
+  50% {
+    transform: translate3d(4px, -9px, 0px);
+  }
+}
+
+.hcm-animate-float-slow {
+  animation: hcmSphereFloatSlow 12s ease-in-out infinite;
+}
+
+.hcm-animate-float-reverse {
+  animation: hcmSphereFloatReverse 14s ease-in-out infinite;
+}
+
+.hcm-animate-float-mini {
+  animation: hcmSphereFloatMini 9s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hcm-animate-float-slow,
+  .hcm-animate-float-reverse,
+  .hcm-animate-float-mini {
+    animation: none;
+  }
+}
